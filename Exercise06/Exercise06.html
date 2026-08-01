@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quản Lý Sách Thư Viện</title>
+    <style>
+        /* Reset CSS cơ bản */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        /* Thẻ Container chính */
+        .app-container {
+            background-color: #ffffff;
+            max-width: 600px;
+            width: 100%;
+            padding: 40px 30px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        /* Biểu tượng trang trí */
+        .app-icon {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+
+        /* Tiêu đề ứng dụng */
+        h1 {
+            color: #2c3e50;
+            font-size: 1.8rem;
+            margin-bottom: 12px;
+            font-weight: 700;
+        }
+
+        /* Trạng thái hệ thống */
+        .status-badge {
+            display: inline-block;
+            background-color: #e3f2fd;
+            color: #0d47a1;
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Khối hướng dẫn người dùng */
+        .instruction-box {
+            background-color: #f8f9fa;
+            border-left: 4px solid #007bff;
+            padding: 15px;
+            border-radius: 4px;
+            text-align: left;
+        }
+
+        .instruction-box p {
+            color: #3e506e;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 8px;
+        }
+
+        .instruction-box ul {
+            margin-left: 20px;
+            color: #3e506e;
+            font-size: 0.9rem;
+        }
+
+        .instruction-box li {
+            margin-bottom: 5px;
+        }
+
+        /* Footer bản quyền */
+        .footer {
+            margin-top: 35px;
+            font-size: 0.8rem;
+            color: #4873aa;
+        }
+    </style>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Biểu tượng cuốn sách -->
+        <div class="app-icon">📚</div>
+        
+        <!-- Tiêu đề chính -->
+        <h1>Ứng Dụng Quản Lý Sách</h1>
+        
+        <!-- Badge trạng thái hệ thống -->
+        <div class="status-badge">Hệ thống đang hoạt động</div>
+        
+        <!-- Hướng dẫn tương tác -->
+        <div class="instruction-box">
+            <p><strong>Hướng dẫn thao tác:</strong></p>
+            <p>Hệ thống quản lý bằng bảng điều khiển lệnh (Console Prompt) đã được kích hoạt. Hãy tương tác trực tiếp với cửa sổ vừa xuất hiện trên trình duyệt:</p>
+            <ul>
+                <li>Nhập từ <strong>1 - 4</strong> để thực hiện các chức năng quản lý.</li>
+                <li>Nhập số <strong>5</strong> để đóng và dừng chương trình.</li>
+            </ul>
+        </div>
+
+        <div class="footer">
+            &copy; 2026 Hệ Thống Quản Lý Thư Viện
+        </div>
+    </div>
+    <script src="./Exercise06.js"></script>
+</body>
+</html>

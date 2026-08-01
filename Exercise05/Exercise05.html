@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hệ Thống Quản Lý Sinh Viên</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; background-color: #f1f5f9; margin: 0; padding: 20px; display: flex; justify-content: center; align-items: center; min-height: 100vh; box-sizing: border-box; }
+        .dashboard-card { background: #ffffff; padding: 30px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.04); max-width: 550px; width: 100%; box-sizing: border-box; }
+        h2 { text-align: center; color: #0f172a; margin-top: 0; margin-bottom: 25px; font-size: 22px; border-bottom: 2px solid #f1f5f9; padding-bottom: 15px; }
+        .form-group { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 15px; }
+        .input-item { text-align: left; }
+        label { display: block; font-weight: 600; color: #475569; margin-bottom: 5px; font-size: 13px; }
+        input { width: 100%; padding: 10px 12px; border: 2px solid #cbd5e1; border-radius: 8px; font-size: 14px; box-sizing: border-box; outline: none; transition: 0.2s; background-color: #f8fafc; }
+        input:focus { border-color: #2563eb; background-color: #ffffff; }
+        .btn-container { display: flex; gap: 10px; margin-bottom: 25px; }
+        button { flex: 1; border: none; padding: 12px; font-size: 14px; border-radius: 8px; cursor: pointer; font-weight: bold; transition: 0.2s; }
+        .btn-add { background-color: #2563eb; color: white; }
+        .btn-add:hover { background-color: #1d4ed8; }
+        .btn-del { background-color: #ef4444; color: white; }
+        .btn-del:hover { background-color: #b91c1c; }
+        .table-wrapper { border: 1px solid #e2e8f0; border-radius: 10px; overflow: hidden; background: #f8fafc; }
+        table { width: 100%; border-collapse: collapse; font-size: 14px; text-align: left; }
+        th { background-color: #edf2f7; padding: 12px; color: #475569; font-weight: 600; border-bottom: 2px solid #cbd5e1; }
+        td { padding: 12px; border-bottom: 1px solid #e2e8f0; color: #334155; }
+        tr:last-child td { border-bottom: none; }
+        .empty-msg { text-align: center; color: #94a3b8; padding: 20px; font-style: italic; }
+    </style>
+</head>
+<body>
+<div class="dashboard-card">
+    <h2>🎓 Student Management Dashboard</h2>
+    
+    <!-- Khung nhập dữ liệu đầu vào -->
+    <div class="form-group">
+        <div class="input-item"><label>Tên sinh viên:</label><input type="text" id="stuName" placeholder="Ví dụ: Nguyễn Văn A"></div>
+        <div class="input-item"><label>Tuổi:</label><input type="number" id="stuAge" placeholder="Ví dụ: 20"></div>
+    </div>
+    <div class="form-group" style="grid-template-columns: 2fr 1fr; margin-bottom: 20px;">
+        <div class="input-item"><label>Mã số sinh viên (ID):</label><input type="text" id="stuId" placeholder="Nhập ID để Thêm hoặc Xóa..."></div>
+    </div>
+
+    <!-- Nút hành động hệ thống -->
+    <div class="btn-container">
+        <button class="btn-add" onclick="studentApp.add()">➕ Thêm Sinh Viên</button>
+        <button class="btn-del" onclick="studentApp.delete()">🗑️ Xóa Theo ID</button>
+    </div>
+
+    <!-- Bảng kết xuất danh sách dữ liệu động -->
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr><th>Mã ID</th><th>Họ và Tên</th><th>Tuổi</th></tr>
+            </thead>
+            <tbody id="tableBody">
+                <tr><td colspan="3" class="empty-msg">Danh sách hiện đang trống...</td></tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+<script src="./Exercise05.js"></script>
+</body>
+</html>

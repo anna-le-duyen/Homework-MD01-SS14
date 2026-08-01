@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hệ Thống Quản Lý Hồ Sơ Nhân Sự Person</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f1f5f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .profile-card {
+            background: #ffffff;
+            width: 350px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            overflow: hidden;
+            text-align: center;
+            border: 1px solid #e2e8f0;
+            transition: transform 0.3s ease;
+        }
+        .profile-card:hover {
+            transform: translateY(-5px);
+        }
+        .profile-header {
+            background: linear-gradient(135deg, #2563eb, #1d4ed8);
+            padding: 35px 20px;
+            color: white;
+        }
+        .avatar-mock {
+            width: 80px;
+            height: 80px;
+            background-color: #ffffff;
+            color: #2563eb;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 32px;
+            font-weight: bold;
+            margin: 0 auto 15px auto;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+        .profile-name {
+            font-size: 22px;
+            font-weight: bold;
+            margin: 0;
+            letter-spacing: 0.5px;
+        }
+        .profile-body {
+            padding: 25px 24px;
+            text-align: left;
+        }
+        .info-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 14px;
+            font-size: 15px;
+            border-bottom: 1px dashed #e2e8f0;
+            padding-bottom: 10px;
+        }
+        .info-row:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        .info-label {
+            color: #64748b;
+            font-weight: 600;
+        }
+        .info-value {
+            color: #1e293b;
+            font-weight: bold;
+        }
+        .console-note {
+            font-size: 12px;
+            color: #94a3b8;
+            text-align: center;
+            margin-top: 20px;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Khung Card Profile Trực Quan -->
+    <div class="profile-card">
+        <div class="profile-header">
+            <!-- Chữ viết tắt của tên làm Avatar -->
+            <div class="avatar-mock" id="avatar">JD</div>
+            <h3 class="profile-name" id="cardName">Loading...</h3>
+        </div>
+        <div class="profile-body">
+            <div class="info-row">
+                <span class="info-label">👤 Tuổi (age):</span>
+                <span class="info-value" id="cardAge">0</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">💼 Nghề nghiệp (job):</span>
+                <span class="info-value" id="cardJob">None</span>
+            </div>
+            <div class="console-note">*Vui lòng nhấn F12 để kiểm tra log Console của máy chấm.</div>
+        </div>
+    </div>
+
+    <!-- Nhúng file logic xử lý đối tượng -->
+    <script src="./exercise01.js"></script>
+</body>
+</html>

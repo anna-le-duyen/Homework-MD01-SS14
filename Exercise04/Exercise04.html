@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hệ Thống Sao Chép Đối Tượng</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; background-color: #f1f5f9; display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0; padding: 20px; }
+        .app-container { background: #ffffff; padding: 30px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.04); max-width: 600px; width: 100%; text-align: center; }
+        h2 { color: #0f172a; margin-top: 0; font-size: 22px; margin-bottom: 25px; }
+        .grid-box { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        .object-card { padding: 20px; border-radius: 12px; border: 1px solid #e2e8f0; text-align: left; }
+        .original-card { background-color: #f8fafc; border-left: 5px solid #64748b; }
+        .copy-card { background-color: #eff6ff; border-left: 5px solid #2563eb; }
+        .card-title { font-weight: bold; font-size: 14px; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 15px; color: #475569; }
+        .copy-card .card-title { color: #1e40af; }
+        .info-row { font-size: 15px; margin-bottom: 8px; font-weight: 500; }
+        .info-row span { font-weight: bold; color: #0f172a; }
+        .console-note { font-size: 12px; color: #94a3b8; text-align: center; margin-top: 25px; font-style: italic; }
+    </style>
+</head>
+<body>
+
+<div class="app-container">
+    <h2>🧬 Bản Sao Chép Đối Tượng</h2>
+    <div class="grid-box">
+        <!-- Đối tượng gốc -->
+        <div class="object-card original-card">
+            <div class="card-title">📦 Original Object</div>
+            <div class="info-row">name: <span id="oriName">Loading...</span></div>
+            <div class="info-row">age: <span id="oriAge">0</span></div>
+        </div>
+        <!-- Đối tượng bản sao -->
+        <div class="object-card copy-card">
+            <div class="card-title">📄 Copy Object</div>
+            <div class="info-row">name: <span id="copyName">Loading...</span></div>
+            <div class="info-row">age: <span id="copyAge">0</span></div>
+        </div>
+    </div>
+    <div class="console-note">*Vui lòng nhấn F12 chọn tab Console để máy chấm tự động ghi nhận kết quả.</div>
+</div>
+<script src="./Exercise04.js"></script>
+</body>
+</html>
